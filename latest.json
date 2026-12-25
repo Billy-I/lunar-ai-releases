@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "version": "0.5.7",
+  "tag": "v0.5.7",
+  "releasedAt": "2026-12-25T21:31:54Z",
+  "releaseNotes": "Integrated macOS & Windows window titlebar with Back/Forward navigation and wider sidebar; live background-terminal indicator with Terminal badge and Continue action; Gemini live checkmark checklist; parallel batching across all models and subscriptions; automated MCP/provider drift watcher & publisher.",
+  "releaseUrl": "https://github.com/Billy-I/lunar-ai-releases/releases/tag/v0.5.7",
+  "channel": "stable",
+  "security": false,
+  "dataFormat": 1,
+  "platforms": {
+    "darwin-arm64": {
+      "record": "eyJhbGciOiJFZERTQSIsInR5cCI6Imx1bmFyLXJlbGVhc2UrandzIiwia2lkIjoibGl2ZS1yZWxlYXNlLTEifQ.eyJ2IjoxLCJpc3MiOiJodHRwczovL2dpdGh1Yi5jb20vQmlsbHktSS9sdW5hci1haS1yZWxlYXNlcyIsImVudiI6ImxpdmUiLCJidWlsZF9pZCI6IjI5OTAwNmQzZSIsInZlcnNpb24iOiIwLjUuNyIsInJlbGVhc2VkX2F0IjoiMjAyNi0xMi0yNVQyMTozMTo1NFoiLCJwbGF0Zm9ybSI6ImRhcndpbiIsImFyY2giOiJhcm02NCIsImNoYW5uZWwiOiJzdGFibGUiLCJzaGEyNTYiOiI4ZWI1YTRkYjkxMWMzYzk0MmUxMGYwMmM5MTEyZDY5M2YwMGI1NDU3YWUwZDIwODYyMTdiMDNmYWYzZjI4OGRiIiwic2VjdXJpdHkiOmZhbHNlLCJkYXRhX2Zvcm1hdCI6MX0.dKHKV9VgvRQN_y4jgC8QnELFYJ3TlmQzV9jQDTbpSx7pxLwcjoyTvXPgJ0uHBm5eAOnWgLcJmZ-VUI5PuqS6Aw",
+      "installer": {
+        "filename": "Lunar-AI-0.5.7-arm64.dmg",
+        "size": 407441782,
+        "sha256": "edf5c3613e43c52ed798bfe564b89d7c398dd90457763aa3cec89e23cb946000",
+        "url": "https://github.com/Billy-I/lunar-ai-releases/releases/download/v0.5.7/Lunar-AI-0.5.7-arm64.dmg"
+      },
+      "update": {
+        "filename": "Lunar-AI-0.5.7-arm64-mac.zip",
+        "size": 414599317,
+        "sha256": "8eb5a4db911c3c942e10f02c9112d693f00b5457ae0d2086217b03faf3f288db",
+        "url": "https://github.com/Billy-I/lunar-ai-releases/releases/download/v0.5.7/Lunar-AI-0.5.7-arm64-mac.zip"
+      }
+    }
+  },
+  "signature": "eyJhbGciOiJFZERTQSIsInR5cCI6Imx1bmFyLW1hbmlmZXN0K2p3cyIsImtpZCI6ImxpdmUtcmVsZWFzZS0xIn0.eyJ2IjoxLCJpc3MiOiJodHRwczovL2dpdGh1Yi5jb20vQmlsbHktSS9sdW5hci1haS1yZWxlYXNlcyIsImVudiI6ImxpdmUiLCJzaGEyNTYiOiI3ZTBhZDAwMGQ2ZGQ3NWE3NjVkODdhOWNlN2EzMWZkNjRlYTI0ZjBlY2NjNmQ5MWMxNGYzMjAzYTQwNzZlNzY5In0.jcrQ_z5iGN5jlhnLObaw1zz-t54X1eG8Nbc6tw1RUWqeinQc4AM57nQeJd8oz4uq67ssMD16iUwzbRXiIXB3Cw"
+}
