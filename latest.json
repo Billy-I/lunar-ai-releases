@@ -1,29 +1,29 @@
 {
   "schema": 1,
-  "version": "0.5.8",
-  "tag": "v0.5.8",
-  "releasedAt": "2026-12-25T23:07:30Z",
-  "releaseNotes": "Removed redundant Back to app button in desktop Settings (replaced with Settings heading), made top-bar Back exit Settings in one click across tab switches, and added comfortable spacing beside macOS traffic lights.",
-  "releaseUrl": "https://github.com/Billy-I/lunar-ai-releases/releases/tag/v0.5.8",
+  "version": "0.5.9",
+  "tag": "v0.5.9",
+  "releasedAt": "2026-12-26T10:53:32Z",
+  "releaseNotes": "Antigravity plugin import (MCP servers & skills), Gemini (Antigravity) label, compacted env-var lists in import view, and updated Exa MCP tool review.",
+  "releaseUrl": "https://github.com/Billy-I/lunar-ai-releases/releases/tag/v0.5.9",
   "channel": "stable",
   "security": false,
   "dataFormat": 1,
   "platforms": {
     "darwin-arm64": {
-      "record": "eyJhbGciOiJFZERTQSIsInR5cCI6Imx1bmFyLXJlbGVhc2UrandzIiwia2lkIjoibGl2ZS1yZWxlYXNlLTEifQ.eyJ2IjoxLCJpc3MiOiJodHRwczovL2dpdGh1Yi5jb20vQmlsbHktSS9sdW5hci1haS1yZWxlYXNlcyIsImVudiI6ImxpdmUiLCJidWlsZF9pZCI6IjZkZWMzYzIzMiIsInZlcnNpb24iOiIwLjUuOCIsInJlbGVhc2VkX2F0IjoiMjAyNi0xMi0yNVQyMzowNzozMFoiLCJwbGF0Zm9ybSI6ImRhcndpbiIsImFyY2giOiJhcm02NCIsImNoYW5uZWwiOiJzdGFibGUiLCJzaGEyNTYiOiJlOGFmM2VlOThlMDRhYzA5Mjc5MjExODAzOTMyOGE1Njc5N2FmODE1OWQzZWUxNjZiYTcxOTVkMDI4NjQ2ZGI2Iiwic2VjdXJpdHkiOmZhbHNlLCJkYXRhX2Zvcm1hdCI6MX0.L5IZt92__bGSW-hTfKJ93XrL4oDftGOYQLNbJO_9nNqSETa1UuhFs0nqehppCqtcrwy4Unrtg9rv5llppBO_Bg",
+      "record": "eyJhbGciOiJFZERTQSIsInR5cCI6Imx1bmFyLXJlbGVhc2UrandzIiwia2lkIjoibGl2ZS1yZWxlYXNlLTEifQ.eyJ2IjoxLCJpc3MiOiJodHRwczovL2dpdGh1Yi5jb20vQmlsbHktSS9sdW5hci1haS1yZWxlYXNlcyIsImVudiI6ImxpdmUiLCJidWlsZF9pZCI6ImZiNmY5ZTA5YyIsInZlcnNpb24iOiIwLjUuOSIsInJlbGVhc2VkX2F0IjoiMjAyNi0xMi0yNlQxMDo1MzozMloiLCJwbGF0Zm9ybSI6ImRhcndpbiIsImFyY2giOiJhcm02NCIsImNoYW5uZWwiOiJzdGFibGUiLCJzaGEyNTYiOiJiZTM0N2MwZTBlZjhjN2M3NmJlMWE1ZjE2MGMwMDcxYjI1ZmRmMmNhMjM2YjMyZGY5NGY2MWEzM2FmOGRhYzNkIiwic2VjdXJpdHkiOmZhbHNlLCJkYXRhX2Zvcm1hdCI6MX0.TfhsOFkIBMFdQIE-z_h_rqWPjcTJ47lC6TN9F_CtzQMsV7BvbTv-eXw7Jz3wAxk6ugwbY_uR33owftJ624olBg",
       "installer": {
-        "filename": "Lunar-AI-0.5.8-arm64.dmg",
-        "size": 407429284,
-        "sha256": "f1dcc92aa2bbc80bd814926732dc46071802ad5633a0fe4e879ca7a9b77ddc62",
-        "url": "https://github.com/Billy-I/lunar-ai-releases/releases/download/v0.5.8/Lunar-AI-0.5.8-arm64.dmg"
+        "filename": "Lunar-AI-0.5.9-arm64.dmg",
+        "size": 407426813,
+        "sha256": "adcad2ca6e1f69b4b848d081b353c68fe6bb0d0c75c26ce09cb9e3825e89c27e",
+        "url": "https://github.com/Billy-I/lunar-ai-releases/releases/download/v0.5.9/Lunar-AI-0.5.9-arm64.dmg"
       },
       "update": {
-        "filename": "Lunar-AI-0.5.8-arm64-mac.zip",
-        "size": 414600337,
-        "sha256": "e8af3ee98e04ac092792118039328a56797af8159d3ee166ba7195d028646db6",
-        "url": "https://github.com/Billy-I/lunar-ai-releases/releases/download/v0.5.8/Lunar-AI-0.5.8-arm64-mac.zip"
+        "filename": "Lunar-AI-0.5.9-arm64-mac.zip",
+        "size": 414592283,
+        "sha256": "be347c0e0ef8c7c76be1a5f160c0071b25fdf2ca236b32df94f61a33af8dac3d",
+        "url": "https://github.com/Billy-I/lunar-ai-releases/releases/download/v0.5.9/Lunar-AI-0.5.9-arm64-mac.zip"
       }
     }
   },
-  "signature": "eyJhbGciOiJFZERTQSIsInR5cCI6Imx1bmFyLW1hbmlmZXN0K2p3cyIsImtpZCI6ImxpdmUtcmVsZWFzZS0xIn0.eyJ2IjoxLCJpc3MiOiJodHRwczovL2dpdGh1Yi5jb20vQmlsbHktSS9sdW5hci1haS1yZWxlYXNlcyIsImVudiI6ImxpdmUiLCJzaGEyNTYiOiI2MDZkMzczZjk4OGYxYWE5MTg1MjU5YzgzOTUxNGNjNGNjZTUwYjllN2UzODYwZGI4YzMzOTZkOGZjMzQ3N2M0In0.5YSfsXAfMNQ02GnwQPvMCzInLlLyITH84c8-fxyxEJ5kPD2y66vD2J4KEjYTGnLvwKasG25qCCxq6aZYDmCpAA"
+  "signature": "eyJhbGciOiJFZERTQSIsInR5cCI6Imx1bmFyLW1hbmlmZXN0K2p3cyIsImtpZCI6ImxpdmUtcmVsZWFzZS0xIn0.eyJ2IjoxLCJpc3MiOiJodHRwczovL2dpdGh1Yi5jb20vQmlsbHktSS9sdW5hci1haS1yZWxlYXNlcyIsImVudiI6ImxpdmUiLCJzaGEyNTYiOiI3Y2VlNWI5NWJkYzMwY2M0NjdlZTE5NTk1YTlhYzMwMGZiZjY0ZTFjZjcwMjg5ZGE5YmRlYzZkNDNiNzExNjQ0In0.w7bxMX6szk7eWGwcCS6F2cwq9X5_LmiWsEbNylPOdga-Ka8znBx_KjxjvIWotUH3er5dAyQ_Xtdd7AbrDIe3Aw"
 }
