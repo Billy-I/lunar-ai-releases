@@ -1,29 +1,29 @@
 {
   "schema": 1,
-  "version": "0.5.9",
-  "tag": "v0.5.9",
-  "releasedAt": "2026-12-26T10:53:32Z",
-  "releaseNotes": "Antigravity plugin import (MCP servers & skills), Gemini (Antigravity) label, compacted env-var lists in import view, and updated Exa MCP tool review.",
-  "releaseUrl": "https://github.com/Billy-I/lunar-ai-releases/releases/tag/v0.5.9",
+  "version": "0.5.10",
+  "tag": "v0.5.10",
+  "releasedAt": "2026-12-26T16:23:46Z",
+  "releaseNotes": "Fast Helper (executor) offloading across Gemini, ChatGPT/Codex, Cursor, Claude, and Lunar models with Work-bar quick picker, native Rust lunar_research pre-fetch, auto-compaction, Work project pre-warming, macOS Gemini keychain fix, and clean sidebar filtering.",
+  "releaseUrl": "https://github.com/Billy-I/lunar-ai-releases/releases/tag/v0.5.10",
   "channel": "stable",
   "security": false,
   "dataFormat": 1,
   "platforms": {
     "darwin-arm64": {
-      "record": "eyJhbGciOiJFZERTQSIsInR5cCI6Imx1bmFyLXJlbGVhc2UrandzIiwia2lkIjoibGl2ZS1yZWxlYXNlLTEifQ.eyJ2IjoxLCJpc3MiOiJodHRwczovL2dpdGh1Yi5jb20vQmlsbHktSS9sdW5hci1haS1yZWxlYXNlcyIsImVudiI6ImxpdmUiLCJidWlsZF9pZCI6ImZiNmY5ZTA5YyIsInZlcnNpb24iOiIwLjUuOSIsInJlbGVhc2VkX2F0IjoiMjAyNi0xMi0yNlQxMDo1MzozMloiLCJwbGF0Zm9ybSI6ImRhcndpbiIsImFyY2giOiJhcm02NCIsImNoYW5uZWwiOiJzdGFibGUiLCJzaGEyNTYiOiJiZTM0N2MwZTBlZjhjN2M3NmJlMWE1ZjE2MGMwMDcxYjI1ZmRmMmNhMjM2YjMyZGY5NGY2MWEzM2FmOGRhYzNkIiwic2VjdXJpdHkiOmZhbHNlLCJkYXRhX2Zvcm1hdCI6MX0.TfhsOFkIBMFdQIE-z_h_rqWPjcTJ47lC6TN9F_CtzQMsV7BvbTv-eXw7Jz3wAxk6ugwbY_uR33owftJ624olBg",
+      "record": "eyJhbGciOiJFZERTQSIsInR5cCI6Imx1bmFyLXJlbGVhc2UrandzIiwia2lkIjoibGl2ZS1yZWxlYXNlLTEifQ.eyJ2IjoxLCJpc3MiOiJodHRwczovL2dpdGh1Yi5jb20vQmlsbHktSS9sdW5hci1haS1yZWxlYXNlcyIsImVudiI6ImxpdmUiLCJidWlsZF9pZCI6ImQzNmU1NjE1NiIsInZlcnNpb24iOiIwLjUuMTAiLCJyZWxlYXNlZF9hdCI6IjIwMjYtMTItMjZUMTY6MjM6NDZaIiwicGxhdGZvcm0iOiJkYXJ3aW4iLCJhcmNoIjoiYXJtNjQiLCJjaGFubmVsIjoic3RhYmxlIiwic2hhMjU2IjoiM2VhODgzMDM1NjgxODE3YjVkNTMxNmM3ODA1NzBhNTEwMjU0N2Q3MTc5NDRmNzI4NTk4MjlhMjI2MDMwMWVmZiIsInNlY3VyaXR5IjpmYWxzZSwiZGF0YV9mb3JtYXQiOjF9.GsMAsPeXnLmTAAAVWRCf0vp0BGxXBQNmvW0IL64mtqbI7UnIMWHzVwqa8l2Xpvp1qsXOLgNc57NxTvJsMNl3Ag",
       "installer": {
-        "filename": "Lunar-AI-0.5.9-arm64.dmg",
-        "size": 407426813,
-        "sha256": "adcad2ca6e1f69b4b848d081b353c68fe6bb0d0c75c26ce09cb9e3825e89c27e",
-        "url": "https://github.com/Billy-I/lunar-ai-releases/releases/download/v0.5.9/Lunar-AI-0.5.9-arm64.dmg"
+        "filename": "Lunar-AI-0.5.10-arm64.dmg",
+        "size": 644480011,
+        "sha256": "c18dd32d05bb2b54678c9d137bec59349996925f1103c9c572f2ebd5f9b54337",
+        "url": "https://github.com/Billy-I/lunar-ai-releases/releases/download/v0.5.10/Lunar-AI-0.5.10-arm64.dmg"
       },
       "update": {
-        "filename": "Lunar-AI-0.5.9-arm64-mac.zip",
-        "size": 414592283,
-        "sha256": "be347c0e0ef8c7c76be1a5f160c0071b25fdf2ca236b32df94f61a33af8dac3d",
-        "url": "https://github.com/Billy-I/lunar-ai-releases/releases/download/v0.5.9/Lunar-AI-0.5.9-arm64-mac.zip"
+        "filename": "Lunar-AI-0.5.10-arm64-mac.zip",
+        "size": 651669984,
+        "sha256": "3ea883035681817b5d5316c780570a5102547d717944f72859829a2260301eff",
+        "url": "https://github.com/Billy-I/lunar-ai-releases/releases/download/v0.5.10/Lunar-AI-0.5.10-arm64-mac.zip"
       }
     }
   },
-  "signature": "eyJhbGciOiJFZERTQSIsInR5cCI6Imx1bmFyLW1hbmlmZXN0K2p3cyIsImtpZCI6ImxpdmUtcmVsZWFzZS0xIn0.eyJ2IjoxLCJpc3MiOiJodHRwczovL2dpdGh1Yi5jb20vQmlsbHktSS9sdW5hci1haS1yZWxlYXNlcyIsImVudiI6ImxpdmUiLCJzaGEyNTYiOiI3Y2VlNWI5NWJkYzMwY2M0NjdlZTE5NTk1YTlhYzMwMGZiZjY0ZTFjZjcwMjg5ZGE5YmRlYzZkNDNiNzExNjQ0In0.w7bxMX6szk7eWGwcCS6F2cwq9X5_LmiWsEbNylPOdga-Ka8znBx_KjxjvIWotUH3er5dAyQ_Xtdd7AbrDIe3Aw"
+  "signature": "eyJhbGciOiJFZERTQSIsInR5cCI6Imx1bmFyLW1hbmlmZXN0K2p3cyIsImtpZCI6ImxpdmUtcmVsZWFzZS0xIn0.eyJ2IjoxLCJpc3MiOiJodHRwczovL2dpdGh1Yi5jb20vQmlsbHktSS9sdW5hci1haS1yZWxlYXNlcyIsImVudiI6ImxpdmUiLCJzaGEyNTYiOiIyOTk1ZGUyMmY4ODZhNTUyMTE2MzY2MDJjZTJhZjBlOTk3YjQ5OTg3MjhkNjdkNjlmMDc0YjcxM2JkYWEyNzk5In0.UcCGOQb7-V4uQYUrPygagXJltNLQbODUa9NqyKYPLLAd62RAX30Hepx9tXS8CWEM07NCtKqLy7XhPGm8_71WAA"
 }
